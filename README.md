@@ -1,0 +1,2 @@
+# AUTOMATE
+Autonomous Quantum intelligence 
